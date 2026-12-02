@@ -7,8 +7,8 @@
 One short line, in the washing machine's voice — the funniest thing it
 would say to its owner:
 
-> You hit pause mid-spin to add one sock, like I'm a bus. I am not a bus.
-> I am a centrifuge with abandonment issues, and that sock is now a hostage.
+> Yes, I walked six inches across the floor during the spin. No, I will
+> not be explaining myself to the dryer.
 
 ## Run it
 
@@ -17,22 +17,30 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` writes that single line to `/output/entry.txt` (146 chars, UTF-8),
-which is what the bounty's judge reads. No network, no input files, no
-dependencies beyond Python 3.13.
+`main.py` writes that single line to `/output/entry.txt` (108 chars,
+UTF-8), which is what the bounty's judge reads. No network, no input
+files, no dependencies beyond Python 3.13.
 
-## Why this line
+## Why this line (revision 2)
 
-The judge weighs, in order: a voice that could only be a washing
-machine's, a surprising turn, a consistent attitude, a fast laugh, and
-freshness. This line is built for that order:
+The first version of this entry, "The Hostage Sock", placed #8 in
+judged round 1 and #413 of 3,374 in round 2. Reading the judged
+round's neighbourhood showed why it slipped: its bus comparison is
+funny but not washing-machine funny, and its hostage-sock ending
+shares an angle with other entries in the field. This revision keeps
+every laugh inside the spin cycle. The judge weighs, in order: a voice
+that could only be a washing machine's, a surprising turn, a
+consistent attitude, a fast laugh, and freshness.
 
-- **Machine-only:** "pause mid-spin", "centrifuge", "sock" — a fridge or a
-  kettle could never say it.
-- **Surprise:** the bus comparison flips into a hostage situation.
-- **Attitude:** indignant and theatrical from the first word to the last.
-- **Fast laugh:** "like I'm a bus" lands in the first sentence.
-- **Fresh:** the Add Garment pause button, not the overdone sock thief.
+- **Machine-only:** a washer walking across the floor on spin —
+  spin vibration is something only a washing machine does.
+- **Surprise:** the confession flips into laundry-room politics; the
+  machine refuses to explain itself to the dryer.
+- **Attitude:** defiant from "Yes" to the last word.
+- **Fast laugh:** "walked six inches" lands in the first six words;
+  at 108 characters nothing is throat-clearing.
+- **Fresh:** spin vibration and the dryer, not the sock thief, the
+  lost coin or the hostage laundry the field keeps reusing.
 
 ## License
 
