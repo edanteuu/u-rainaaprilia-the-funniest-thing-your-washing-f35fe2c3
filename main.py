@@ -43,7 +43,12 @@ def main() -> None:
     text = LINE.strip()
     assert "\n" not in text, "entry must be a single line"
     assert 1 <= len(text) <= 280, f"entry must be 1-280 chars, got {len(text)}"
-    out.write_text(text, encoding="utf-8")
+    assert text.isascii(), "entry must be plain ASCII so no judge-side decoding can mangle it"
+    # Write atomically: a crash mid-write must never leave a truncated
+    # entry for the judge to read.
+    tmp = out.with_suffix(".tmp")
+    tmp.write_text(text, encoding="utf-8")
+    tmp.replace(out)
     print(f"wrote {len(text)} chars to {out}")
 
 
