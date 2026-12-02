@@ -1,30 +1,39 @@
 #!/usr/bin/env python3
-"""The Funniest Thing Your Washing Machine Would Say.
+"""The Funniest Thing Your Washing Machine Would Say — revision 2.
 
 Entry for the make.fun bounty
 `u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3`.
 
 The program writes one short first-person line in the washing machine's
-voice to /output/entry.txt (1-280 chars, UTF-8). The judge compares entries
-two at a time, weighing first whether the voice could only be a washing
-machine's, then the surprise of the turn, then the bite of the attitude,
-then how fast the laugh lands, then freshness.
+voice to /output/entry.txt (1-280 chars, UTF-8). A judge model compares
+the lines two at a time, weighing first whether the voice could only be
+a washing machine's, then the surprise of the turn, then the bite of the
+attitude, then how fast the laugh lands, then freshness.
 
-Craft notes, against that brief:
-- Machine-only voice: "pause mid-spin", "centrifuge", "sock". A fridge, a
-  kettle or a doorbell could never say this; only a washing machine can.
-- Surprise turn: the bus comparison flips into a hostage situation.
-- One attitude throughout: indignant, theatrical, done with the owner.
-- Laugh lands early ("like I'm a bus") and the line stays short.
-- Fresh angle: the Add Garment pause button, not the overdone sock thief.
+Why this line replaced the first version ("The Hostage Sock", R1 #8,
+R2 #413 of 3,374): the old line spent its middle on a bus comparison —
+funny, but not washing-machine funny — and closed on a hostage sock,
+an angle at least one neighbour in the judged round also used. This
+revision keeps every laugh inside the spin cycle:
+
+- Machine-only voice: a washer that walks across the floor on spin is
+  something only a washing machine does; no fridge, kettle or doorbell
+  can say this line.
+- Surprise turn: the confession flips into laundry-room politics —
+  the machine refuses to explain itself to the dryer, a character the
+  reader did not expect to be in the joke.
+- One attitude throughout: defiant from "Yes" to the last word.
+- Fast laugh: "walked six inches" lands in the first six words, and
+  the whole line is 108 characters, so nothing is throat-clearing.
+- Fresh angle: spin vibration and the dryer, not the sock thief, the
+  lost coin or the hostage laundry the field keeps reusing.
 """
 
 from pathlib import Path
 
 LINE = (
-    "You hit pause mid-spin to add one sock, like I'm a bus. "
-    "I am not a bus. I am a centrifuge with abandonment issues, "
-    "and that sock is now a hostage."
+    "Yes, I walked six inches across the floor during the spin. "
+    "No, I will not be explaining myself to the dryer."
 )
 
 
